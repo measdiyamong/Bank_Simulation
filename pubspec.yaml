@@ -1,0 +1,9 @@
+name: bank_simulation
+description: Simple Bank Simulation System
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  intl: ^0.20.2
